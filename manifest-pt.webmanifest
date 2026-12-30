@@ -1,0 +1,85 @@
+{
+  "name": "Guilherme Machado | Portfólio",
+  "short_name": "DEV GuiCRM",
+  "description": "Portfólio de Guilherme Machado: suporte de TI, automação e desenvolvimento web.",
+  "lang": "pt-BR",
+  "start_url": "pt-br.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#020c1e",
+  "theme_color": "#020c1e",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Apresentação",
+      "url": "pt-br.html#apresentacao",
+      "icons": [
+        {
+          "src": "assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Projetos",
+      "url": "pt-br.html#projects",
+      "icons": [
+        {
+          "src": "assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Contato",
+      "url": "pt-br.html#contact",
+      "icons": [
+        {
+          "src": "assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/app-wide-pt.jpg",
+      "sizes": "1280x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "Capa no computador"
+    },
+    {
+      "src": "assets/app-narrow-pt.jpg",
+      "sizes": "780x1560",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "Capa no celular"
+    }
+  ]
+}
