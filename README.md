@@ -36,3 +36,4 @@ HTML, CSS e JavaScript, sem frameworks nem etapa de build. Fonte Red Hat (Google
 | `assets/projects/` | Capturas dos projetos (960 x 600) |
 
 Para incluir um projeto, copie um bloco `<article class="project">` nas duas páginas, ajuste o número no botão do filtro e no topo da página. Com `data-star`, o projeto também entra na apresentação, que é montada a partir do conteúdo da página.
+
